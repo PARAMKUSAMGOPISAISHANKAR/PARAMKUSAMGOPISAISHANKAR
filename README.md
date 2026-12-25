@@ -137,20 +137,19 @@ fun_fact: "I turn ☕ coffee into 🤖 intelligent solutions!"
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔐 <a href="https://github.com/<YOUR_EXACT_USERNAME>/<EXACT_REPO_NAME_1>">Smart Password Generator</a></h3>
+<h3>🔐 <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Password-Generator">Smart Password Generator</a></h3>
 
 A secure, customizable password generator built to create strong, random passwords with user-defined length and character options.
 
 </td>
 <td width="50%" valign="top">
-<h3>📊 <a href="https://github.com/<YOUR_EXACT_USERNAME>/<EXACT_REPO_NAME_2>">Student Performance Predictor</a></h3>
+<h3>📊 <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/REPLACE_WITH_CORRECT_REPO_NAME">Student Performance Predictor</a></h3>
 
 A machine learning model that predicts student academic performance based on study patterns, attendance, and other key factors.
 
 </td>
 </tr>
 </table>
-
 <br/>
 
 <details>
