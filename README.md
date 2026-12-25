@@ -242,29 +242,39 @@ fun_fact: "I turn ☕ coffee into 🤖 intelligent solutions!"
 ## 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=PARAMKUSAMGOPISAISHANKAR&theme=tokyonight&no-frame=true&column=7&margin-w=6&title=Stars,Followers,Commits,Repositories,Issues,PullRequest,Reviews"/>
-</div>
-
----
-
-## 📚 Currently Learning
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=14&pause=1500&color=1D9E75&center=true&vCenter=true&width=500&lines=📖+Currently+Upskilling+in...;🧠+Advanced+Machine+Learning;🔗+REST+API+Development;☁️+Cloud+Computing+%28AWS%2FGCP%29;🏗️+Software+Design+Patterns;📱+Full-Stack+Application+Dev;🚢+Deployment+%26+DevOps+Basics" alt="Learning" />
-
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
 </div>
 
 <br/>
 
+## 📘 Currently Learning
+
 <div align="center">
 
-![Advanced ML](https://img.shields.io/badge/🧠_Advanced_ML-In_Progress-534AB7?style=for-the-badge)
-![REST APIs](https://img.shields.io/badge/🔗_REST_APIs-In_Progress-1D9E75?style=for-the-badge)
-![Cloud](https://img.shields.io/badge/☁️_Cloud_Computing-Learning-EF9F27?style=for-the-badge)
-![Design Patterns](https://img.shields.io/badge/🏗️_Design_Patterns-Learning-534AB7?style=for-the-badge)
-![Full-Stack](https://img.shields.io/badge/📱_Full--Stack-In_Progress-1D9E75?style=for-the-badge)
-![DevOps](https://img.shields.io/badge/🚢_DevOps_Basics-Learning-EF9F27?style=for-the-badge)
+<table>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Advanced%20ML-In%20Progress-7F77DD?style=for-the-badge&logo=brain&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/REST%20APIs-In%20Progress-1D9E75?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Cloud%20Computing-Learning-F7A41D?style=for-the-badge&logo=icloud&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Design%20Patterns-Learning-534AB7?style=for-the-badge&logo=blueprint&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Full--Stack-In%20Progress-1D9E75?style=for-the-badge&logo=stackshare&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/DevOps%20Basics-Learning-F7A41D?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</td>
+</tr>
+</table>
 
 </div>
 
