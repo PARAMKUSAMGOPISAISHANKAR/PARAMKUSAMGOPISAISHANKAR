@@ -137,21 +137,15 @@ fun_fact: "I turn ☕ coffee into 🤖 intelligent solutions!"
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔐 <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Smart-Password-Generator">Smart Password Generator</a></h3>
+<h3>🔐 <a href="https://github.com/<YOUR_EXACT_USERNAME>/<EXACT_REPO_NAME_1>">Smart Password Generator</a></h3>
 
 A secure, customizable password generator built to create strong, random passwords with user-defined length and character options.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Security-1D9E75?style=flat-square&logo=shield&logoColor=white"/>
-
 </td>
 <td width="50%" valign="top">
-<h3>📊 <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Student-Performance-Predictor">Student Performance Predictor</a></h3>
+<h3>📊 <a href="https://github.com/<YOUR_EXACT_USERNAME>/<EXACT_REPO_NAME_2>">Student Performance Predictor</a></h3>
 
 A machine learning model that predicts student academic performance based on study patterns, attendance, and other key factors.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-7F77DD?style=flat-square&logo=scikit-learn&logoColor=white"/>
 
 </td>
 </tr>
