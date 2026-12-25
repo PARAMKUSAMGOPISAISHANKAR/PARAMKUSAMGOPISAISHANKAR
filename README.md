@@ -134,26 +134,28 @@ fun_fact: "I turn ☕ coffee into 🤖 intelligent solutions!"
 
 ## 🌟 Featured Projects
 
-<div align="center">
-
 <table>
 <tr>
-<td align="center" width="50%">
-<a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Smart-Password-Generator">
-<img src="./assets/smart-password-generator.png" width="380" alt="Smart Password Generator"/><br/>
-<b>🔐 Smart Password Generator</b>
-</a>
+<td width="50%" valign="top">
+<h3>🔐 <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Smart-Password-Generator">Smart Password Generator</a></h3>
+
+A secure, customizable password generator built to create strong, random passwords with user-defined length and character options.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Security-1D9E75?style=flat-square&logo=shield&logoColor=white"/>
+
 </td>
-<td align="center" width="50%">
-<a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Student-Performance-Predictor">
-<img src="./assets/student-performance-predictor.png" width="380" alt="Student Performance Predictor"/><br/>
-<b>📊 Student Performance Predictor</b>
-</a>
+<td width="50%" valign="top">
+<h3>📊 <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Student-Performance-Predictor">Student Performance Predictor</a></h3>
+
+A machine learning model that predicts student academic performance based on study patterns, attendance, and other key factors.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-7F77DD?style=flat-square&logo=scikit-learn&logoColor=white"/>
+
 </td>
 </tr>
 </table>
-
-</div>
 
 <br/>
 
