@@ -11,7 +11,12 @@
     <img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-166534?style=for-the-badge"/>
     <img alt="Andhra Pradesh, India" src="https://img.shields.io/badge/India-1D4ED8?style=for-the-badge"/>
   </p>
-  <p><a href="#about-me">About</a> · <a href="#tech-stack">Tech stack</a> · <a href="#featured-projects">Projects</a> · <a href="#github-activity">Activity</a></p>
+  <p>
+    <a href="#about-me"><img src="./assets/profile/nav-about.svg" width="116" height="36" alt="About"/></a>
+    <a href="#tech-stack"><img src="./assets/profile/nav-tech-stack.svg" width="138" height="36" alt="Tech stack"/></a>
+    <a href="#featured-projects"><img src="./assets/profile/nav-projects.svg" width="126" height="36" alt="Projects"/></a>
+    <a href="#github-activity"><img src="./assets/profile/nav-activity.svg" width="120" height="36" alt="Activity"/></a>
+  </p>
 </div>
 
 ## About me
@@ -94,12 +99,13 @@ My academic background is in **Artificial Intelligence & Machine Learning (B.Tec
 ## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR">
-    <img height="165" alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=PARAMKUSAMGOPISAISHANKAR&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=14b8a6&icon_color=14b8a6"/>
-    <img height="165" alt="Most-used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARAMKUSAMGOPISAISHANKAR&layout=compact&theme=transparent&hide_border=true&title_color=14b8a6"/>
-  </a>
+  <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR"><img src="./assets/profile/github-overview.svg" width="48%" alt="GitHub public repository overview"/></a>
+  <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR?tab=repositories"><img src="./assets/profile/repository-languages.svg" width="48%" alt="Primary languages by public repository count"/></a>
   <br/>
-  <img width="90%" alt="GitHub contribution activity over time" src="https://github-readme-activity-graph.vercel.app/graph?username=PARAMKUSAMGOPISAISHANKAR&bg_color=0b1220&color=ccfbf1&line=14b8a6&point=5eead4&area=true&hide_border=true"/>
+  <br/>
+  <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR#contribution-graph"><img src="./assets/profile/github-activity.svg" width="100%" alt="Animated monthly commit chart and daily repository activity heatmap"/></a>
+  <p><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR#contribution-graph"><strong>View live GitHub contributions ↗</strong></a></p>
+  <sub>Snapshot of public default-branch commits authored by this account; GitHub's native contribution graph includes additional activity.</sub>
 </div>
 
 ## Let's connect
