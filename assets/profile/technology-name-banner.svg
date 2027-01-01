@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img">
+<title>Paramkusam Gopi Sai Shankar — Technology name banner</title>
+<desc>Developer name centered over a dark futuristic circuit-board background with dimensional microchips and animated teal signal lights.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07121f"/><stop offset=".5" stop-color="#122940"/><stop offset="1" stop-color="#071921"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#7296a7"/><stop offset=".38" stop-color="#254456"/><stop offset="1" stop-color="#102030"/></linearGradient>
+ <linearGradient id="chip" x2="1" y2="1"><stop stop-color="#264c5e"/><stop offset="1" stop-color="#0b1825"/></linearGradient>
+ <linearGradient id="center" x2="1" y2="0"><stop stop-color="#07121e" stop-opacity="0"/><stop offset=".18" stop-color="#07121e" stop-opacity=".86"/><stop offset=".5" stop-color="#091827" stop-opacity=".94"/><stop offset=".82" stop-color="#07121e" stop-opacity=".86"/><stop offset="1" stop-color="#07121e" stop-opacity="0"/></linearGradient>
+ <linearGradient id="name" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c2f3f4"/></linearGradient>
+ <radialGradient id="glowfield"><stop stop-color="#0d9488" stop-opacity=".5"/><stop offset="1" stop-color="#0d9488" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H24V24" fill="none" stroke="#77c3d0" stroke-width=".6" stroke-opacity=".17"/></pattern>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="rounded"><rect width="960" height="218" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#rounded)">
+<rect width="960" height="218" fill="url(#bg)"/><rect width="960" height="218" fill="url(#grid)"/>
+<ellipse cx="140" cy="108" rx="250" ry="150" fill="url(#glowfield)"/><ellipse cx="834" cy="115" rx="250" ry="155" fill="url(#glowfield)"/>
+<g stroke="#416e83" stroke-width="1" fill="none" opacity=".53">
+<path d="M0 12H35l42 25h90l20 12h175"/><path d="M960 12H925l-42 -25h-90l-20 -12h-175"/><path d="M0 35H44l42 -25h103l20 12h185"/><path d="M960 35H916l-42 25h-103l-20 -12h-185"/><path d="M0 58H53l42 25h116l20 12h195"/><path d="M960 58H907l-42 -25h-116l-20 -12h-195"/><path d="M0 81H62l42 -25h129l20 12h205"/><path d="M960 81H898l-42 25h-129l-20 -12h-205"/><path d="M0 104H71l42 25h142l20 12h215"/><path d="M960 104H889l-42 -25h-142l-20 -12h-215"/><path d="M0 127H80l42 -25h155l20 12h225"/><path d="M960 127H880l-42 25h-155l-20 -12h-225"/><path d="M0 150H89l42 25h168l20 12h235"/><path d="M960 150H871l-42 -25h-168l-20 -12h-235"/><path d="M0 173H98l42 -25h181l20 12h245"/><path d="M960 173H862l-42 25h-181l-20 -12h-245"/><path d="M0 196H107l42 25h194l20 12h255"/><path d="M960 196H853l-42 -25h-194l-20 -12h-255"/>
+</g>
+<g fill="none" stroke="#2dd4bf" opacity=".62" stroke-width="1.5" stroke-linecap="round">
+ <path d="M0 42H73L119 69H250"/><path d="M0 176H69L109 148H244"/><path d="M960 38H891L846 65H711"/><path d="M960 180H895L853 151H726"/>
+ <path d="M183 0V25L218 49H334"/><path d="M781 218V189L750 169H630"/>
+</g>
+<g fill="#5eead4" filter="url(#glow)"><circle r="2.3"><animateMotion path="M0 42H73L119 69H250" dur="3.1s" begin="0s" repeatCount="indefinite"/></circle><circle r="2.3"><animateMotion path="M244 148H109L69 176H0" dur="3.47s" begin="0.3s" repeatCount="indefinite"/></circle><circle r="2.3"><animateMotion path="M960 38H891L846 65H711" dur="3.84s" begin="0.6s" repeatCount="indefinite"/></circle><circle r="2.3"><animateMotion path="M726 151H853L895 180H960" dur="4.21s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle><circle r="2.3"><animateMotion path="M183 0V25L218 49H334" dur="4.58s" begin="1.2s" repeatCount="indefinite"/></circle><circle r="2.3"><animateMotion path="M781 218V189L750 169H630" dur="4.95s" begin="1.5s" repeatCount="indefinite"/></circle></g>
+<!-- Layered processor modules, with metal edges, sockets and circuit-board pins -->
+<g transform="translate(104 108) rotate(-18)">
+ <rect x="-55" y="-55" width="110" height="110" rx="10" fill="#04101b" opacity=".7" transform="translate(7 11)"/>
+ <rect x="-56" y="-56" width="112" height="112" rx="10" fill="url(#metal)" stroke="#588c9d" stroke-width="1.4"/>
+ <rect x="-45" y="-45" width="90" height="90" rx="6" fill="#0c2030" stroke="#2dd4bf" stroke-opacity=".7"/>
+ <g stroke="#82aeb8" stroke-width="2.6" stroke-linecap="round"><path d="M-37 -57v-12M-37 57v12M-57 -37h-12M57 -37h12"/><path d="M-24.7 -57v-12M-24.7 57v12M-57 -24.7h-12M57 -24.7h12"/><path d="M-12.399999999999999 -57v-12M-12.399999999999999 57v12M-57 -12.399999999999999h-12M57 -12.399999999999999h12"/><path d="M-0.09999999999999432 -57v-12M-0.09999999999999432 57v12M-57 -0.09999999999999432h-12M57 -0.09999999999999432h12"/><path d="M12.200000000000003 -57v-12M12.200000000000003 57v12M-57 12.200000000000003h-12M57 12.200000000000003h12"/><path d="M24.5 -57v-12M24.5 57v12M-57 24.5h-12M57 24.5h12"/><path d="M36.80000000000001 -57v-12M36.80000000000001 57v12M-57 36.80000000000001h-12M57 36.80000000000001h12"/></g>
+ <rect x="-34" y="-34" width="68" height="68" rx="7" fill="url(#chip)" stroke="#6595a6"/>
+ <rect x="-28" y="-28" width="56" height="56" rx="6" fill="#092b37" stroke="#34d6c0" stroke-opacity=".62" stroke-width="1.2"/>
+ <path d="M-19 10V-7L0 -18L19 -7V10L0 20Z M0 -18V20 M-19 -7L0 4L19 -7" fill="none" stroke="#78eee0" stroke-width="1.8" stroke-linejoin="round" filter="url(#glow)"/>
+ <path d="M-48 -48H-28M48 48H28M-48 -48V-28M48 48V28" fill="none" stroke="#8cf2e8" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g transform="translate(852 109) rotate(17)">
+ <rect x="-55" y="-55" width="110" height="110" rx="10" fill="#04101b" opacity=".7" transform="translate(7 11)"/>
+ <rect x="-56" y="-56" width="112" height="112" rx="10" fill="url(#metal)" stroke="#588c9d" stroke-width="1.4"/>
+ <rect x="-45" y="-45" width="90" height="90" rx="6" fill="#0c2030" stroke="#2dd4bf" stroke-opacity=".7"/>
+ <g stroke="#82aeb8" stroke-width="2.6" stroke-linecap="round"><path d="M-37 -57v-12M-37 57v12M-57 -37h-12M57 -37h12"/><path d="M-24.7 -57v-12M-24.7 57v12M-57 -24.7h-12M57 -24.7h12"/><path d="M-12.399999999999999 -57v-12M-12.399999999999999 57v12M-57 -12.399999999999999h-12M57 -12.399999999999999h12"/><path d="M-0.09999999999999432 -57v-12M-0.09999999999999432 57v12M-57 -0.09999999999999432h-12M57 -0.09999999999999432h12"/><path d="M12.200000000000003 -57v-12M12.200000000000003 57v12M-57 12.200000000000003h-12M57 12.200000000000003h12"/><path d="M24.5 -57v-12M24.5 57v12M-57 24.5h-12M57 24.5h12"/><path d="M36.80000000000001 -57v-12M36.80000000000001 57v12M-57 36.80000000000001h-12M57 36.80000000000001h12"/></g>
+ <rect x="-34" y="-34" width="68" height="68" rx="7" fill="url(#chip)" stroke="#6595a6"/>
+ <rect x="-28" y="-28" width="56" height="56" rx="6" fill="#092b37" stroke="#34d6c0" stroke-opacity=".62" stroke-width="1.2"/>
+ <g fill="none" stroke="#75e8de" stroke-width="1.6"><path d="M-18 -16L0 -7L18 -16M-18 16L0 7L18 16M-18 -16L0 7L18 -16M-18 16L0 -7L18 16"/></g>
+ <g fill="#b2ffed" filter="url(#glow)"><circle cx="-18" cy="-16" r="2.8"><animate attributeName="opacity" values=".4;1;.4" dur="2s" begin="0s" repeatCount="indefinite"/></circle><circle cx="18" cy="-16" r="2.8"><animate attributeName="opacity" values=".4;1;.4" dur="2s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="0" cy="-7" r="2.8"><animate attributeName="opacity" values=".4;1;.4" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="0" cy="7" r="2.8"><animate attributeName="opacity" values=".4;1;.4" dur="2s" begin="0.6000000000000001s" repeatCount="indefinite"/></circle><circle cx="-18" cy="16" r="2.8"><animate attributeName="opacity" values=".4;1;.4" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="18" cy="16" r="2.8"><animate attributeName="opacity" values=".4;1;.4" dur="2s" begin="1s" repeatCount="indefinite"/></circle></g>
+</g>
+<!-- Dark glass text panel ensures legibility and keeps all text inside the banner -->
+<rect x="177" y="33" width="606" height="152" rx="18" fill="url(#center)" stroke="#5b99a9" stroke-opacity=".35"/>
+<path d="M200 55V47Q200 43 204 43H226M760 55V47Q760 43 756 43H734M200 163V171Q200 175 204 175H226M760 163V171Q760 175 756 175H734" fill="none" stroke="#72ded5" stroke-width="1.5" stroke-opacity=".75" stroke-linecap="round"/>
+<g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+ <text x="480" y="71" font-size="14" font-weight="600" fill="#83e8df" letter-spacing="4">HI, I'M</text>
+ <text x="480" y="115" font-size="35" font-weight="750" fill="url(#name)">Paramkusam Gopi Sai Shankar</text>
+ <path d="M382 130H578" stroke="#46b6bd" stroke-width="1.2" opacity=".7"/>
+ <text x="480" y="156" font-size="14" font-weight="500" fill="#9ed4dc">Python Developer · AI &amp; ML · Full-Stack Development</text>
+</g>
+<path d="M28 17H66M28 17V48M932 17H894M932 17V48M28 201H66M28 201V170M932 201H894M932 201V170" fill="none" stroke="#6ad8ca" stroke-width="1.3" stroke-opacity=".65"/>
+</g>
+<rect x=".8" y=".8" width="958.4" height="216.4" rx="20" fill="none" stroke="#3e8294" stroke-width="1.6"/>
+</svg>

@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Paramkusam Gopi Sai Shankar 👋</h1>
-  <p><strong>Python Developer · AI & Machine Learning · Full-Stack Development</strong></p>
+  <p><img src="./assets/profile/technology-name-banner.svg" width="100%" alt="Paramkusam Gopi Sai Shankar — Python Developer, AI and Machine Learning, Full-Stack Development"/></p>
 
   <img alt="Building intelligent applications, learning and solving problems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1100&color=14B8A6&center=true&vCenter=true&width=560&height=45&lines=Building+intelligent+applications;Turning+data+into+insights;Learning+Python+and+DSA;Creating+full-stack+experiences" />
 
@@ -42,45 +41,43 @@ My academic background is in **Artificial Intelligence & Machine Learning (B.Tec
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Email-Security-System"><img src="./assets/profile/email-security.svg" width="112" height="112" alt="Animated AI Email Security System icon"/></a>
-      <h3><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Email-Security-System">AI Email Security System</a></h3>
-      <p>Detects suspicious emails, spam and phishing indicators with explainable risk analysis.</p>
-      <p><code>React · TypeScript · Django · NLP</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Email-Security-System"><img src="./assets/profile/email-security.svg" width="72" height="72" alt="Animated AI Email Security icon"/></a>
+      <h4><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Email-Security-System">AI Email Security System</a></h4>
+      <p>Email threat detection with explainable risk analysis.</p>
+      <sub>React · TypeScript · Django · NLP</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Churn-Prediction"><img src="./assets/profile/churnsense.svg" width="112" height="112" alt="Animated ChurnSense icon"/></a>
-      <h3><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Churn-Prediction">ChurnSense</a></h3>
-      <p>Customer churn risk dashboard with heuristic scoring, analytics and saved predictions.</p>
-      <p><code>React · Tailwind · Supabase</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Churn-Prediction"><img src="./assets/profile/churnsense.svg" width="72" height="72" alt="Animated ChurnSense icon"/></a>
+      <h4><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Churn-Prediction">ChurnSense</a></h4>
+      <p>Churn scoring, analytics and risk dashboards.</p>
+      <sub>React · Tailwind · Supabase</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/CREDIT-CARD-FRAUD-DETECTION"><img src="./assets/profile/fraud-detection.svg" width="112" height="112" alt="Animated Credit Card Fraud Detection icon"/></a>
-      <h3><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/CREDIT-CARD-FRAUD-DETECTION">Credit Card Fraud Detection</a></h3>
-      <p>A project exploring credit card fraud detection.</p>
-      <p><code>Machine learning</code></p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Password-Generator"><img src="./assets/profile/password-generator.svg" width="112" height="112" alt="Animated Smart Password Generator icon"/></a>
-      <h3><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Password-Generator">Smart Password Generator</a></h3>
-      <p>Desktop password generator with customizable length, character sets and strength feedback.</p>
-      <p><code>Python · CustomTkinter</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/CREDIT-CARD-FRAUD-DETECTION"><img src="./assets/profile/fraud-detection.svg" width="72" height="72" alt="Animated Credit Card Fraud icon"/></a>
+      <h4><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/CREDIT-CARD-FRAUD-DETECTION">Credit Card Fraud Detection</a></h4>
+      <p>Machine learning for credit card fraud detection.</p>
+      <sub>Machine learning</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Quiz-app-JS-master"><img src="./assets/profile/quiz-app.svg" width="112" height="112" alt="Animated Interactive Quiz App icon"/></a>
-      <h3><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Quiz-app-JS-master">Interactive Quiz App</a></h3>
-      <p>Browser-based quiz with automatic scoring, feedback and restart functionality.</p>
-      <p><code>HTML · CSS · JavaScript</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Password-Generator"><img src="./assets/profile/password-generator.svg" width="72" height="72" alt="Animated Password Generator icon"/></a>
+      <h4><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Password-Generator">Smart Password Generator</a></h4>
+      <p>Custom passwords with real-time strength feedback.</p>
+      <sub>Python · CustomTkinter</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Python_DSA"><img src="./assets/profile/python-dsa.svg" width="112" height="112" alt="Animated Python DSA icon"/></a>
-      <h3><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Python_DSA">Python DSA</a></h3>
-      <p>Python practice repository for strengthening coding and problem-solving skills.</p>
-      <p><code>Python</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Quiz-app-JS-master"><img src="./assets/profile/quiz-app.svg" width="72" height="72" alt="Animated Interactive Quiz icon"/></a>
+      <h4><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Quiz-app-JS-master">Interactive Quiz App</a></h4>
+      <p>Browser quiz with scoring, feedback and restart.</p>
+      <sub>HTML · CSS · JavaScript</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Python_DSA"><img src="./assets/profile/python-dsa.svg" width="72" height="72" alt="Animated Python DSA icon"/></a>
+      <h4><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Python_DSA">Python DSA</a></h4>
+      <p>Python practice for coding and problem solving.</p>
+      <sub>Python · DSA</sub>
     </td>
   </tr>
 </table>
@@ -96,6 +93,23 @@ My academic background is in **Artificial Intelligence & Machine Learning (B.Tec
 | Generative AI & prompt engineering | Cloud computing & DevOps |
 | Model evaluation | Software design patterns |
 
+## Pinned repositories
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Email-Security-System"><img src="./assets/profile/pin-email-security.svg" width="205" alt="AI Email Security — TypeScript, public repository"/></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/AI-Churn-Prediction"><img src="./assets/profile/pin-churnsense.svg" width="205" alt="ChurnSense — TypeScript, public repository"/></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/CREDIT-CARD-FRAUD-DETECTION"><img src="./assets/profile/pin-fraud-detection.svg" width="205" alt="Credit Card Fraud — Jupyter Notebook, public repository"/></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Password-Generator"><img src="./assets/profile/pin-password-generator.svg" width="205" alt="Password Generator — Python, public repository"/></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Quiz-app-JS-master"><img src="./assets/profile/pin-quiz-app.svg" width="205" alt="Interactive Quiz — JavaScript, public repository"/></a></td>
+    <td width="33%" align="center" valign="middle"><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR/Python_DSA"><img src="./assets/profile/pin-python-dsa.svg" width="205" alt="Python DSA — Python, public repository"/></a></td>
+  </tr>
+</table>
+
+[**Explore all repositories →**](https://github.com/PARAMKUSAMGOPISAISHANKAR?tab=repositories)
+
 ## GitHub activity
 
 <div align="center">
@@ -104,6 +118,8 @@ My academic background is in **Artificial Intelligence & Machine Learning (B.Tec
   <br/>
   <br/>
   <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR#contribution-graph"><img src="./assets/profile/github-activity.svg" width="100%" alt="Animated monthly commit chart and daily repository activity heatmap"/></a>
+  <br/>
+  <a href="https://github.com/PARAMKUSAMGOPISAISHANKAR?tab=repositories"><img src="./assets/profile/activity-overview.svg" width="100%" alt="Activity overview: top repositories and authored commit distribution"/></a>
   <p><a href="https://github.com/PARAMKUSAMGOPISAISHANKAR#contribution-graph"><strong>View live GitHub contributions ↗</strong></a></p>
   <sub>Snapshot of public default-branch commits authored by this account; GitHub's native contribution graph includes additional activity.</sub>
 </div>
